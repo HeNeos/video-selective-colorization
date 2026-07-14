@@ -1,0 +1,4 @@
+(executable
+ (public_name video-selective-colorization)
+ (name main)
+ (libraries video_selective_colorization))
