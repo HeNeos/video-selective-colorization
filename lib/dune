@@ -1,3 +1,3 @@
 (library
  (name video_selective_colorization)
- (libraries opencv))
+ (libraries opencv hue_math))
